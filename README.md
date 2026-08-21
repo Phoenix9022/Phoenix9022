@@ -1,6 +1,6 @@
 # Prashant Malani
 
-### Computer Science Student
+### Engineering Student
 
 Building strong fundamentals in **Java, Data Structures & Algorithms, Software Development, and Cloud Computing.**
 
